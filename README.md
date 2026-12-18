@@ -1,4 +1,4 @@
-# macos-vmware-oc4vm-guide
+
 # macOS in VMware with OC4VM — a tested guide
 
 **English and italian version on releases**
@@ -79,8 +79,7 @@ rows become tested.
    from third-party sites: unknown provenance, malware risk.
 3. **QEMU for Windows** from https://qemu.weilnetz.de/w64/ (linked from
    qemu.org): latest `qemu-w64-setup-....exe`. The installer asks for
-   admin rights and is unsigned; extracted, it runs with no issues and leaves
-   nothing in the system.
+   admin rights and is unsigned.
 
 ## Step 2 — Template and recovery image from Apple
 
