@@ -85,7 +85,7 @@ rows become tested.
 
 1. In the extracted OC4VM folder, copy the **Intel or AMD** template
    (under `vmware\`) matching your CPU to your own folder, e.g.
-   for exaple `Documents\Virtual Machines\macOS-VM`. Do not put it inside VMware's
+   `Documents\Virtual Machines\macOS-VM`. Do not put it inside VMware's
    program folder. The template folder is the one containing the `.vmx`
    file; a folder containing only `config.plist` is a configuration
    subfolder, not the template. If in doubt, search the extracted OC4VM
@@ -136,7 +136,7 @@ skip to Step 4. Otherwise install QEMU and convert the `.dmg`:
    - The template disk (500 GB) is dynamic, not preallocated: it only
      grows as needed and does not consume 500 GB of real space.
 3. Add → Hard Disk → **Use an existing virtual disk** → select
-   `macos-recovery.vmdk` from the VM folder,without removing
+   `macos-recovery.vmdk` from the VM folder, without removing
     the template's OpenCore disk.
    
 ## Step 5 — Install macOS
