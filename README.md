@@ -151,7 +151,7 @@ skip to Step 4. Otherwise install QEMU and convert the `.dmg`:
    rest downloads from Apple over NAT: this takes time.
 5. At every reboot, choose **Macintosh HD** (or macOS Installer) at the
    OpenCore menu, never Base System again.
-6. During setup: **skip Apple ID sign-in** for now and leave
+6. During setup: **skip Apple ID sign-in** for now and
    **Leave automatic updates off**: on Hackintosh and VM setups,
    **update manually, after taking a snapshot.**
 
