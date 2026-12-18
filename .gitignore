@@ -1,0 +1,15 @@
+# Non pubblicare file Apple, VMware, OC4VM o dati personali
+*.dmg
+*.iso
+*.vmdk
+*.vmx
+*.nvram
+*.vmsn
+*.vmem
+*.zip
+EFI/
+OC4VM/
+Virtual Machines/
+*.log
+.DS_Store
+Thumbs.db
